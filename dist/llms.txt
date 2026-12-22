@@ -1,0 +1,58 @@
+# AM DEVS
+
+> AM DEVS is an independent digital studio focused on building thoughtful, responsive websites and digital experiences for businesses and ambitious ideas.
+
+## Website
+- Homepage: https://am-gendev.aurashadow89.workers.dev/
+
+## About
+
+AM DEVS brings design, technology, and clear thinking together to create useful digital experiences. The studio's website describes its approach as designing with intent, developing with purpose, and building for what is next.
+
+## Services
+
+- Website development
+- E-commerce websites
+- Portfolio websites
+- Landing pages
+- Full-stack develop
+
+Project scope, features, delivery timeline, and final pricing are confirmed with the client before work begins.
+
+## Process
+
+1. Discuss the client's goals and project requirements.
+2. Agree on scope, pages, features, and timeline.
+3. Design and develop a responsive experience for phones, tablets, and desktops.
+4. Review the work and agree on any refinements.
+5. Confirm launch arrangements and any ongoing support.
+
+The exact process may vary with project scope.
+
+## Pricing
+
+AM DEVS displays indicative project package pricing in Indian rupees. The final quote depends on agreed requirements. Domain registration, hosting, and paid third-party services may be quoted separately where needed. Visitors should use the website's pricing section or contact form for current package details and a project-specific quote.
+
+## Website sections
+
+The AM DEVS website is a single-page site with these sections:
+
+- Home: #home
+- Our approach: #work
+- Technology: #stack
+- Pricing: #pricing
+- FAQs: #faq
+- Contact: #contact
+- Founders: #founders (when present on the published version)
+
+## Contact
+
+- Email: aurashadow89@gmail.com
+- Website contact form: visitors can prepare an enquiry and continue through WhatsApp or email.
+- Response-time statement on the website: within one business day.
+
+## Important notes
+
+- Package prices and availability can change. Confirm current details directly with AM DEVS.
+- Do not assume that every technology or integration is included in every project.
+- The client and AM DEVS should agree on final scope, deliverables, timeline, and price before work starts.

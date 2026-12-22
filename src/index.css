@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/*
+ * Tailwind v4 already ships a reset (preflight), so no global
+ * `* { margin: 0; padding: 0 }` is needed here.
+ *
+ * That old un-layered reset was the bug: un-layered CSS always beats
+ * Tailwind's layered utilities, so every p-*, px-*, py-*, m-*, mt-* class
+ * (contact card, coin picker, tool dock) was silently set to 0.
+ */
+
+html,
+body {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  display: block;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  text-align: initial;
+}

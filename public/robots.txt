@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://am-gendev.aurashadow89.workers.dev/sitemap.xml
